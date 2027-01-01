@@ -20,9 +20,8 @@ I enjoy learning new skills and building projects.
 
 st.header("Professional Experience")
 st.write("Scientist II (Analytics) | Catalent Pharma Solutions | September 2020 – Present")
-st.write("- Utilize techniques and skills in using laboratory instruments (e.g. Gas Chromatography, 
-         High-Performance Liquid Chromatography, UV-Vis spectrometer, and Karl Fisher) and other scientific equipment.")
 st.write("- Project Technical Lead. Attends client meetings independently. Ensures client timing is met. Delineates work to others within the project. ")
+st.write("- Utilizes techniques and skills using labortory instruments (e.g. Gas Chromatography, High-Performance Liquid Chromatography, UV-Vis spectrometer, and Karl Fisher). ")
 st.write("Associate Scientist (Incoming QC-Raw Materials) | Catalent Pharma Solutions | September 2016 – September 2020")
 st.write("- Describe your responsibilities and achievements.")
 st.write("Job Title | Company | Dates")
