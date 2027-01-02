@@ -44,13 +44,6 @@ st.write("Bachelor of Science in Chemistry | June 2016")
 st.write("Northwest Missouri State University - Maryville MO")
 st.write("Master of Science in Data Analytics | December 2024")
 
-st.header("Projects")
-st.subheader("Python Calculator")
-st.write("Built a basic calculator using Python.")
-
-st.subheader("To-Do List")
-st.write("Created a Python application to manage daily tasks.")
-
 st.header("Contact")
 st.write("Email: hmassey12@outlook.com")
 
